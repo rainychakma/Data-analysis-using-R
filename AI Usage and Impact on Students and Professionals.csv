@@ -1,0 +1,301 @@
+User_ID,Age,Gender,Country,User_Type,Education_Level,Profession,Monthly_Income,AI_Tool,AI_Purpose,AI_Usage_Hours_Per_Day,Monthly_AI_Cost,Productivity_Score,Accuracy_Rating,Satisfaction_Score,Time_Saved_Hours_Per_Week,Work_or_Study_Hours_Per_Day,Would_Recommend
+U0193,22,Male,Pakistan,Professional,Postgraduate,Customer Support Specialist,1141,Meta AI,Customer Support,0.5,50,4.9,4,6,1.2,8.3,Yes
+U0061,26,Male,Canada,Professional,Undergraduate,Software Developer,552,Google Gemini,Coding,0.5,20,5.1,4,6,5.5,5.9,Maybe
+U0204,30,Female,Philippines,Professional,PhD,Software Engineer,7690,Claude,Coding,0.5,0,6.5,4,6,5.9,8.4,Yes
+U0003,27,Female,Australia,Student,Postgraduate,Student,440,ChatGPT,Data Analysis,0.5,20,9.7,2,6,0.1,2.6,Yes
+U0197,24,Female,Philippines,Student,High School,Student,152,Microsoft Copilot,Writing,0.5,10,2.3,4,7,4.9,8.3,No
+U0110,23,Male,India,Professional,Diploma,Customer Support Executive,483,DeepSeek,Customer Support,0.6,0,4.7,4,7,3.4,6.7,No
+U0088,21,Male,France,Professional,High School,Data Entry Specialist,1761,Google Gemini,Data Analysis,0.6,20,3.5,5,7,3.4,6.4,Yes
+U0259,28,Male,USA,Professional,PhD,Software Developer,1930,ChatGPT,Coding,0.6,10,3.1,4,7,6,11,No
+U0271,22,Female,USA,Professional,Undergraduate,Software Developer,2307,Grammarly,Coding,0.6,10,5.8,4,6,5.9,5.4,Yes
+U0200,21,Male,Philippines,Professional,Diploma,Software Developer,2690,DeepSeek,Coding,0.6,0,3.2,4,7,4.9,8.4,Yes
+U0128,32,Male,India,Professional,Diploma,Software Developer ,1407,Grammarly,Coding,0.6,100,5.4,3,6,4.2,7,Yes
+U0042,23,Male,Brazil,Student,High School,Student,109,ChatGPT,Studying,0.6,0,4.8,3,5,3.1,5.5,Yes
+U0125,19,Female,India,Student,High School,Student,0,ChatGPT,Coding,0.6,20,5.2,2,6,12,6.9,Yes
+U0149,23,Male,Kenya,Student,Undergraduate,Student,215,ChatGPT,Coding,0.6,0,1.8,2,7,16.3,7.4,Yes
+U0277,27,Male,USA,Student,Undergraduate,Student,504,ChatGPT,Research,0.6,20,4,3,8,11.8,7.6,Maybe
+U0032,25,Male,Brazil,Student,High School,Student,366,ChatGPT,Writing,0.6,0,6.1,4,7,9.8,5.1,Yes
+U0158,19,Male,Nigeria,Student,Undergraduate,Student,204,Meta AI,Writing,0.6,0,7.4,4,5,0.8,7.6,Yes
+U0195,22,Male,Pakistan,Professional,Diploma,Administrative Officer,1188,Perplexity AI,Office Work,0.7,20,3.3,2,4,1.6,8.3,Maybe
+U0181,39,Female,Pakistan,Professional,Undergraduate,Content Manager,4964,Google Gemini,Content Creation,0.7,20,5.6,3,6,2.7,8,No
+U0103,17,Male,Germany,Professional,Diploma,Customer Support Executive,627,Grammarly,Customer Support,0.7,20,5.8,3,5,5.9,6.5,Yes
+U0194,20,Male,Pakistan,Professional,Postgraduate,Data Scientist,1575,ChatGPT,Data Analysis,0.7,20,8.6,4,6,1.2,8.3,Yes
+U0002,46,Female,Australia,Professional,Diploma,Software Developer,448,ChatGPT,Coding,0.7,10,3,4,6,0.1,2.3,No
+U0179,22,Male,Pakistan,Professional,Undergraduate,Marketing Officer,1567,Microsoft Copilot,Research,0.7,10,4,4,4,0.5,8,Yes
+U0268,21,Female,USA,Student,Undergraduate,Student,302,Google Gemini,Studying,0.7,0,3.4,4,8,4.8,20,Yes
+U0067,17,Other,Canada,Student,Undergraduate,Student,68,ChatGPT,Studying,0.7,0,7.8,4,9,14.2,6,Yes
+U0098,47,Female,Germany,Student,Undergraduate,Student,312,Microsoft Copilot,Coding,0.7,0,3.4,2,5,3.2,6.4,No
+U0212,26,Female,Philippines,Student,Undergraduate,Student,0,Microsoft Copilot,Content Creation,0.7,20,5.7,4,7,5.2,8.6,Yes
+U0090,39,Female,France,Student,High School,Student,118,Meta AI,Research,0.7,0,5,4,5,4.9,6.4,Yes
+U0224,26,Male,UK,Student,Postgraduate,Student,96,ChatGPT,Studying,0.7,10,3.1,4,7,6.5,8.9,Yes
+U0145,22,Female,India,Professional,Postgraduate,Content Strategist,4186,ChatGPT,Writing,0.8,10,2.5,4,7,1.4,7.4,Yes
+U0114,34,Female,India,Professional,Undergraduate,Software Developer,3307,ChatGPT,Coding,0.8,10,5.5,4,5,5.5,6.7,Yes
+U0033,46,Female,Brazil,Student,High School,Student,0,Google Gemini,Studying,0.8,10,6.1,2,6,8.1,5.2,Yes
+U0210,44,Female,Philippines,Student,Undergraduate,Student,243,Microsoft Copilot,Studying,0.8,0,4,4,6,2.1,8.6,No
+U0047,36,Other,Brazil,Student,PhD,Student,0,Google Gemini,Coding,0.8,100,9.4,3,3,0.8,5.6,Yes
+U0280,21,Female,USA,Student,Postgraduate,Student,82,Google Gemini,Coding,0.8,0,4.3,3,6,5.7,8.7,Yes
+U0290,31,Female,USA,Student,Postgraduate,Student,82,Google Gemini,Coding,0.8,10,3.7,4,7,0,7.2,Yes
+U0111,31,Male,India,Professional,Undergraduate,Content Manager,2688,Meta AI,Writing,0.9,20,4.3,4,6,3.8,6.7,Maybe
+U0176,36,Male,Pakistan,Professional,Diploma,Customer Support Executive,1977,ChatGPT,Customer Support,0.9,20,6.1,4,7,11.4,7.8,Maybe
+U0106,16,Female,India,Professional,Undergraduate,Customer Support Manager,5563,ChatGPT,Customer Support,0.9,0,6,2,5,13,6.6,Yes
+U0164,33,Female,Nigeria,Professional,Postgraduate,Researcher,384,Microsoft Copilot,Research,0.9,20,2.5,2,3,7.1,7.6,Maybe
+U0120,27,Male,India,Student,Undergraduate,Student,157,ChatGPT,Studying,0.9,0,8.9,5,8,13.1,6.8,Yes
+U0034,25,Male,Brazil,Student,Undergraduate,Student,0,Grammarly,Studying,0.9,25,4.5,4,9,15.8,5.2,Yes
+U0157,21,Male,Nigeria,Student,Undergraduate,Student,126,ChatGPT,Research,0.9,0,5.3,5,10,7.4,7.5,Yes
+U0122,24,Female,India,Student,Undergraduate,Student,624,Google Gemini,Research,0.9,20,6.8,4,5,3,6.9,Yes
+U0198,28,Female,Philippines,Professional,Undergraduate,Customer Support Executive,1930,ChatGPT,Customer Support,1,0,5.2,4,4,5,8.3,Yes
+U0266,22,Other,USA,Professional,PhD,Data Analyst,1208,Perplexity AI,Office Work,1,0,8.3,3,4,5,12.2,Yes
+U0156,19,Male,Nigeria,Student,PhD,Student,238,Claude,Research,1,10,8.3,4,8,6.5,7.5,No
+U0039,40,Male,Brazil,Student,Postgraduate,Student,614,Claude,Research,1,0,9.3,4,7,8.4,5.4,Yes
+U0092,21,Male,Germany,Student,Undergraduate,Student,113,Perplexity AI,Data Analysis,1,0,5.1,2,4,6.6,6.4,Yes
+U0152,35,Male,Nigeria,Student,Undergraduate,Student,402,ChatGPT,Coding,1,0,4.9,4,6,0.5,7.5,No
+U0178,16,Female,Pakistan,Student,Undergraduate,Student,442,ChatGPT,Coding,1,20,4.1,2,6,13.5,7.9,Yes
+U0137,22,Other,India,Student,Postgraduate,Student,0,Microsoft Copilot,Coding,1,20,5.8,3,6,10,7.2,Yes
+U0004,49,Female,Australia,Student,Undergraduate,Student,66,ChatGPT,Studying,1.1,0,4.6,4,6,3.8,2.8,Yes
+U0267,27,Female,USA,Student,PhD,Student,707,ChatGPT,Data Analysis,1.1,30,5.6,4,8,10.7,12.4,Yes
+U0094,22,Male,Germany,Professional,Diploma,Content Creator,1930,ChatGPT,Content Creation,1.2,0,4.5,4,8,7.7,6.4,Yes
+U0011,22,Female,Australia,Professional,Undergraduate,Customer Support Specialist,5268,Perplexity AI,Customer Support,1.2,0,4.8,3,6,3.7,3.9,No
+U0074,20,Male,Canada,Professional,High School,Researcher,488,DeepSeek,Research,1.2,10,4.8,4,4,0.5,6.2,Yes
+U0246,17,Male,UK,Professional,Undergraduate,Software Developer,4466,ChatGPT,Coding,1.2,0,2.1,2,6,2,9.8,Yes
+U0166,23,Female,Nigeria,Student,Undergraduate,Student,133,ChatGPT,Studying,1.2,30,4.9,4,8,6.8,7.6,Yes
+U0100,20,Other,Germany,Student,Undergraduate,Student,698,Google Gemini,Research,1.2,0,7.8,4,3,2.2,6.5,Yes
+U0134,17,Other,India,Student,Undergraduate,Student,675,Claude,Content Creation,1.2,10,5.7,3,5,3,7.2,No
+U0028,27,Other,Brazil,Student,Undergraduate,Student,100,ChatGPT,Writing,1.2,0,9.9,4,4,4.6,4.9,Yes
+U0077,47,Female,Canada,Student,Undergraduate,Student,76,ChatGPT,Data Analysis,1.2,20,7,4,6,4.8,6.2,Yes
+U0205,20,Male,Philippines,Student,Undergraduate,Student,444,Google Gemini,Studying,1.2,20,8.7,4,7,11.5,8.4,Yes
+U0069,16,Male,Canada,Professional,Undergraduate,Content Manager,3337,ChatGPT,Studying,1.3,0,4.7,3,4,3.4,6.1,Yes
+U0108,34,Female,India,Professional,Postgraduate,Content Strategist,2090,ChatGPT,Content Creation,1.3,20,4.8,5,8,2.1,6.7,Yes
+U0237,21,Female,UK,Professional,Postgraduate,Customer Support Manager,942,Perplexity AI,Customer Support,1.3,0,4.9,3,3,2.5,9.5,No
+U0058,27,Male,Canada,Professional,High School,Data Analyst,4499,Claude,Data Analysis,1.3,20,3.4,3,5,2,5.9,No
+U0226,55,Male,UK,Professional,High School,Digital Marketing Manager,376,Claude,Content Creation,1.3,30,3.8,4,7,9.9,9,Yes
+U0279,22,Male,USA,Professional,Undergraduate,Software Developer,6399,ChatGPT,Coding,1.3,0,7.7,4,7,1.9,8,Yes
+U0291,31,Male,USA,Professional,Undergraduate,Software Developer,6399,ChatGPT,Coding,1.3,20,2.8,3,9,11.4,8.4,No
+U0027,20,Male,Brazil,Student,Undergraduate,Student,0,ChatGPT,Coding,1.3,50,5.8,3,6,4.2,4.9,Yes
+U0093,16,Male,Germany,Student,Undergraduate,Student,221,DeepSeek,Coding,1.3,0,3.4,2,5,6.6,6.4,Yes
+U0251,28,Male,USA,Student,Undergraduate,Student,0,Microsoft Copilot,Research,1.3,0,5,2,5,5.8,10.1,No
+U0169,17,Female,Pakistan,Professional,Undergraduate,Content Creator,1192,ChatGPT,Content Creation,1.4,0,4,4,4,5,7.7,No
+U0126,36,Male,India,Professional,Postgraduate,Researcher,2116,Google Gemini,Research,1.4,30,3.4,3,5,5,6.9,No
+U0019,18,Male,Australia,Professional,Undergraduate,Software Developer,3944,Perplexity AI,Coding,1.4,0,6.6,3,6,7.2,4.6,No
+U0117,27,Female,India,Student,Undergraduate,Student,219,Grammarly,Studying,1.4,0,7.7,4,6,8.4,6.8,Maybe
+U0189,36,Male,Pakistan,Student,Undergraduate,Student,600,ChatGPT,Studying,1.4,0,5,3,5,3.7,8.2,Yes
+U0250,26,Male,USA,Student,Postgraduate,Student,137,Microsoft Copilot,Coding,1.4,0,8.8,2,5,0,10.1,Yes
+U0089,34,Male,France,Student,Postgraduate,Student,0,ChatGPT,Coding,1.4,0,4.9,4,7,3.7,6.4,Yes
+U0165,32,Male,Nigeria,Student,High School,Student,86,Google Gemini,Studying,1.4,0,8.3,4,5,7.1,7.6,Yes
+U0017,27,Male,Australia,Student,Undergraduate,Student,67,ChatGPT,Coding,1.4,0,3.8,3,4,0,4.5,Yes
+U0283,35,Male,India,Professional,Undergraduate,Business Analyst,3513,Perplexity AI,Data Analysis,1.5,25,6.1,3,6,2.3,7.2,Yes
+U0230,21,Female,UK,Professional,High School,Content Creator,3054,ChatGPT,Customer Support,1.5,50,7.2,4,9,3.9,9.2,Yes
+U0168,48,Female,Nigeria,Professional,Postgraduate,Data Analyst,1884,Google Gemini,Data Analysis,1.5,0,5.4,3,6,2.9,7.7,Yes
+U0107,17,Male,India,Professional,PhD,ML Engineer,8205,ChatGPT,Coding,1.5,0,7.5,2,8,5,6.6,Yes
+U0045,25,Male,Brazil,Professional,Undergraduate,Software Developer,987,ChatGPT,Coding,1.5,0,2.1,2,4,5,5.5,Yes
+U0239,35,Male,UK,Professional,Postgraduate,Software Engineer,887,Google Gemini,Coding,1.5,0,5.7,3,4,5.1,9.5,Yes
+U0225,31,Male,UK,Student,Undergraduate,Student,774,Meta AI,Data Analysis,1.5,0,5.6,4,6,4.3,9,Yes
+U0142,32,Male,India,Student,Undergraduate,Student,528,Perplexity AI,Studying,1.5,0,3.4,3,5,7.4,7.3,No
+U0272,32,Male,USA,Student,Undergraduate,Student,77,Grammarly,Research,1.5,0,7,2,4,1.5,5.8,Yes
+U0087,32,Male,France,Student,Undergraduate,Student,387,Microsoft Copilot,Content Creation,1.5,50,7.8,3,5,2.3,6.4,Maybe
+U0112,35,Female,India,Student,Undergraduate,Student,553,Perplexity AI,Writing,1.5,20,3,2,4,5.2,6.7,Yes
+U0215,35,Male,Philippines,Student,Postgraduate,Student,109,Google Gemini,Writing,1.5,0,4.3,4,7,4.1,8.6,No
+U0240,22,Female,UK,Student,Postgraduate,Student,335,Perplexity AI,Coding,1.5,10,5.2,3,4,5.4,9.5,No
+U0037,17,Male,Brazil,Professional,Diploma,Content Creator,418,ChatGPT,Writing,1.6,0,5.4,2,3,2.7,5.4,Yes
+U0209,30,Female,Philippines,Professional,Undergraduate,Content Creator,392,ChatGPT,Content Creation,1.6,20,4.2,5,9,16.2,8.5,Maybe
+U0095,32,Female,Germany,Professional,Postgraduate,Content Strategist,730,ChatGPT,Writing,1.6,0,6.1,4,8,7.7,6.4,Yes
+U0075,23,Male,Canada,Professional,Undergraduate,Content Writer,5260,ChatGPT,Writing,1.6,10,3.6,3,5,2.6,6.2,No
+U0163,35,Other,Nigeria,Professional,Postgraduate,Researcher,5903,ChatGPT,Research,1.6,0,7.5,4,9,7,7.6,Yes
+U0222,29,Female,UK,Student,High School,Student,0,Microsoft Copilot,Studying,1.6,30,6.5,4,7,7.9,8.8,Yes
+U0133,20,Female,India,Student,Postgraduate,Student,135,Claude,Research,1.6,25,3.7,4,7,5.3,7.1,Yes
+U0080,37,Male,Canada,Student,High School,Student,158,ChatGPT,Coding,1.6,0,3.7,4,7,8.3,6.2,No
+U0207,63,Male,Philippines,Student,Undergraduate,Student,132,Claude,Content Creation,1.6,10,6.5,4,5,4.9,8.5,Yes
+U0229,24,Female,UK,Student,Undergraduate,Student,0,ChatGPT,Writing,1.6,10,4.2,3,6,3.6,9.2,No
+U0102,29,Male,Germany,Student,Undergraduate,Student,0,Google Gemini,Studying,1.6,0,5.2,2,6,5.2,6.5,Yes
+U0053,33,Female,Canada,Student,Undergraduate,Student,88,ChatGPT,Research,1.6,0,2.3,3,9,15.2,5.7,Yes
+U0245,24,Female,UK,Professional,High School,Administrative Officer,1320,Claude,Office Work,1.7,0,5.9,5,5,4.9,9.7,Yes
+U0167,24,Male,Nigeria,Professional,High School,Content Writer,1595,ChatGPT,Writing,1.7,0,6.7,2,5,2.5,7.7,Maybe
+U0059,22,Male,Canada,Professional,High School,Customer Support Executive,3546,Perplexity AI,Customer Support,1.7,0,4.5,5,6,3.9,5.9,Yes
+U0059,26,Male,Canada,Professional,High School,Customer Support Executive,3546,Perplexity AI,Customer Support,1.7,0,6.1,4,5,4.1,5.9,Yes
+U0030,27,Female,Brazil,Professional,PhD,Customer Support Manager,9938,Claude,Research,1.7,20,5.2,4,7,4.8,5.1,Yes
+U0232,41,Other,UK,Professional,Undergraduate,Data Analyst,5785,Claude,Data Analysis,1.7,20,3.9,3,5,11.5,9.3,Yes
+U0203,23,Female,Philippines,Professional,Undergraduate,Software Developer,1991,Google Gemini,Coding,1.7,0,5.7,4,7,5.7,8.4,Yes
+U0264,31,Female,USA,Professional,Undergraduate,Software Developer,1367,Meta AI,Coding,1.7,20,2.7,5,9,5,11.6,Yes
+U0022,20,Female,Brazil,Professional,Diploma,Software Developer,1404,ChatGPT,Coding,1.7,25,4.7,4,7,2.7,4.8,Yes
+U0015,54,Male,Australia,Student,Postgraduate,Student,56,Google Gemini,Studying,1.7,0,6.6,3,5,1.9,4.3,Yes
+U0160,19,Male,Nigeria,Student,Undergraduate,Student,250000,ChatGPT,Research,1.7,25,2.9,3,6,1.8,7.6,No
+U0038,37,Male,Brazil,Student,Undergraduate,Student,98,Claude,Writing,1.7,0,7.6,3,5,3,5.4,Yes
+U0227,30,Male,UK,Student,Postgraduate,Student,0,ChatGPT,Writing,1.7,25,5.2,3,7,13.4,9,No
+U0066,21,Female,Canada,Professional,Undergraduate,Content Creator,8255,Microsoft Copilot,Studying,1.8,0,6.6,4,7,9,6,Yes
+U0265,23,Female,USA,Professional,Undergraduate,Content Writer,863,Grammarly,Writing,1.8,10,5,4,7,1.6,12,Maybe
+U0124,23,Male,India,Professional,Undergraduate,Digital Marketing Manager,210,ChatGPT,Content Creation,1.8,0,6.9,4,9,6.8,6.9,Maybe
+U0216,27,Male,Philippines,Student,Undergraduate,Student,137,Claude,Coding,1.8,20,4.3,4,7,4.1,8.6,Yes
+U0254,17,Female,USA,Professional,Undergraduate,Customer Support Manager,3159,Perplexity AI,Customer Support,1.9,0,5.1,2,3,2.7,10.4,No
+U0254,39,Female,USA,Professional,Undergraduate,Customer Support Manager,3159,Perplexity AI,Customer Support,1.9,0,4.4,3,5,4.2,10.5,Yes
+U0161,18,Female,Nigeria,Professional,Postgraduate,Customer Support Specialist,6171,Google Gemini,Customer Support,1.9,0,3.3,4,7,2.9,7.6,No
+U0056,21,Female,Canada,Professional,Diploma,Web Developer,874,ChatGPT,Coding,1.9,20,4.1,4,10,12.8,5.8,Yes
+U0223,20,Female,UK,Professional,Diploma,Marketing Officer,6197,ChatGPT,Writing,1.9,20,2.9,2,5,2.2,8.8,No
+U0173,29,Male,Pakistan,Professional,Undergraduate,Software Developer,6437,Google Gemini,Coding,1.9,0,3.6,3,6,8.3,7.8,Maybe
+U0127,47,Male,India,Student,PhD,Student,0,ChatGPT,Studying,1.9,0,5,3,5,5,6.9,Yes
+U0041,16,Female,Brazil,Student,Undergraduate,Student,74,ChatGPT,Content Creation,1.9,0,1.8,3,8,14.9,5.4,No
+U0079,29,Male,Canada,Student,Undergraduate,Student,613,Google Gemini,Studying,1.9,20,3.4,4,7,8.3,6.2,Maybe
+U0278,30,Male,USA,Student,Undergraduate,Student,507,Perplexity AI,Studying,1.9,0,7.2,4,7,1.5,7.9,No
+U0221,22,Female,Philippines,Student,High School,Student,191,Claude,Coding,1.9,0,8.7,4,6,0.4,8.8,Yes
+U0258,23,Female,USA,Student,Undergraduate,Student,63,Perplexity AI,Research,1.9,0,8.4,3,6,1,10.9,Yes
+U0269,97,Male,USA,Professional,Postgraduate,Business Analyst,5421,ChatGPT,Office Work,2,0,7,4,8,4.8,20,Yes
+U0177,23,Male,Pakistan,Professional,High School,Content Creator,486,ChatGPT,Content Creation,2,20,5,3,4,1.2,7.9,Maybe
+U0159,22,Female,Nigeria,Professional,Postgraduate,Project Manager,5976,ChatGPT,Office Work,2,0,7.6,3,6,1.1,7.6,Yes
+U0236,35,Female,UK,Professional,Postgraduate,Research Scientist,1057,ChatGPT,Research,2,0,8.8,3,4,1.7,9.5,Yes
+U0051,53,Male,Canada,Student,High School,Student,0,Google Gemini,Studying,2,0,7.3,3,5,5.5,5.7,Yes
+U0044,31,Male,Brazil,Student,Undergraduate,Student,523,Claude,Research,2,0,7,4,6,17.7,5.5,Yes
+U0029,17,Male,Brazil,Student,Undergraduate,Student,0,Claude,Studying,2,25,4.1,3,7,5.1,4.9,No
+U0275,24,Male,USA,Student,High School,Student,0,Google Gemini,Data Analysis,2,20,7.3,3,8,11.7,6.5,Yes
+U0006,23,Male,Australia,Professional,Undergraduate,Content Creator,1194,Claude,Research,2.1,25,4.5,2,5,11.6,3,No
+U0018,27,Male,Australia,Professional,Postgraduate,Content Strategist,10311,Google Gemini,Writing,2.1,0,3.4,4,7,4.3,4.6,Maybe
+U0235,24,Male,UK,Professional,Postgraduate,Content Strategist,1114,Microsoft Copilot,Writing,2.1,30,4.7,3,6,3.5,9.4,Yes
+U0049,20,Female,Canada,Professional,Undergraduate,Software Developer,2945,Perplexity AI,Coding,2.1,0,7.6,2,4,3.6,5.6,Yes
+U0184,23,Female,Pakistan,Professional,PhD,Software Engineer,1378,Perplexity AI,Coding,2.1,0,3.8,4,7,2.9,8.1,No
+U0068,40,Female,Canada,Student,High School,Student,0,ChatGPT,Studying,2.1,0,7.4,4,6,2.5,6.1,Yes
+U0043,16,Male,Brazil,Student,Undergraduate,Student,118,Google Gemini,Coding,2.1,10,5,2,6,6.4,5.5,Yes
+U0208,24,Female,Philippines,Student,Undergraduate,Student,100,Perplexity AI,Content Creation,2.1,0,5.4,3,6,6.8,8.5,Yes
+U0057,23,Male,Canada,Student,High School,Student,198,Perplexity AI,Writing,2.1,0,6.7,4,7,1,5.9,Yes
+U0234,20,Female,UK,Student,Undergraduate,Student,0,ChatGPT,Writing,2.1,30,4.5,4,9,7.5,9.4,Maybe
+U0206,32,Male,Philippines,Student,Undergraduate,Student,73,ChatGPT,Writing,2.1,0,5.9,2,5,0.6,8.5,Yes
+U0118,27,Other,India,Professional,Undergraduate,Content Creator,3477,ChatGPT,Content Creation,2.2,0,6.1,3,9,12.3,6.8,No
+U0286,63,Female,USA,Professional,Postgraduate,Software Developer,666,ChatGPT,Customer Support,2.2,0,4.1,3,6,7.5,7.2,No
+U0233,29,Male,UK,Professional,Undergraduate,Software Developer,1469,Google Gemini,Customer Support,2.2,0,3.8,2,5,7.5,9.4,Yes
+U0144,27,Female,India,Professional,Undergraduate,Software Developer,7739,ChatGPT,Coding,2.2,0,5.8,3,8,10,7.3,Yes
+U0024,22,Male,Brazil,Student,Undergraduate,Student,237,Microsoft Copilot,Content Creation,2.2,0,4,4,8,10.2,4.8,No
+U0248,33,Female,USA,Professional,Postgraduate,Content Strategist,6779,ChatGPT,Data Analysis,2.3,0,9.1,3,5,5,9.9,Yes
+U0001,48,Other,Australia,Professional,Diploma,Data Analyst,898,ChatGPT,Data Analysis,2.3,0,4.4,3,5,2.9,2.1,Yes
+U0081,22,Male,France,Professional,Diploma,Researcher,334,ChatGPT,Research,2.3,0,3.2,4,7,9.2,6.2,Yes
+U0276,39,Female,USA,Student,Undergraduate,Student,93,ChatGPT,Writing,2.3,0,4.8,3,5,0.1,7.4,Yes
+U0154,56,Male,Nigeria,Student,Undergraduate,Student,83,Claude,Studying,2.3,0,5,5,8,5.7,7.5,Maybe
+U0082,97,Male,France,Professional,Undergraduate,Technical Writer,7178,ChatGPT,Writing,2.3,0,5.4,4,4,1.8,6.3,Yes
+U0231,27,Male,UK,Professional,Postgraduate,Data Analyst,1091,ChatGPT,Data Analysis,2.4,20,5.6,3,7,6.5,9.3,Maybe
+U0054,19,Male,Canada,Student,High School,Student,206,Google Gemini,Coding,2.4,20,2.9,4,7,5,5.7,No
+U0076,30,Male,Canada,Student,Postgraduate,Student,130,Claude,Research,2.4,0,3.8,4,6,2.7,6.2,No
+U0287,63,Other,Australia,Student,Undergraduate,Student,0,Meta AI,Studying,2.4,30,3.5,2,5,12.1,7.2,Yes
+U0040,18,Male,Brazil,Professional,Undergraduate,Digital Marketing Manager,4102,Google Gemini,Content Creation,2.5,25,5,4,7,8.4,5.4,No
+U0213,61,Female,Philippines,Student,Undergraduate,Student,0,ChatGPT,Writing,2.5,10,4.3,4,6,5.7,8.6,No
+U0274,29,Female,USA,Professional,Undergraduate,Data Analyst,3204,ChatGPT,Data Analysis,2.6,0,5,3,6,6.9,6.5,Maybe
+U0141,16,Female,India,Student,High School,Student,0,Grammarly,Coding,2.6,20,4.7,4,9,6.7,7.3,Yes
+U0115,41,Male,India,Professional,Undergraduate,Business Analyst,4070,Claude,Office Work,2.7,25,2.4,4,6,7.1,6.7,Maybe
+U0135,26,Female,India,Professional,Postgraduate,Researcher,856,ChatGPT,Research,2.7,0,1.9,2,6,7.2,7.2,No
+U0282,32,Female,UK,Professional,Diploma,Researcher,3218,Meta AI,Research,2.7,25,2.1,4,5,2,7.2,No
+U0244,48,Female,UK,Student,Postgraduate,Student,520,ChatGPT,Studying,2.7,10,4.9,3,7,6.5,9.7,Yes
+U0292,39,Female,UK,Student,Postgraduate,Student,520,ChatGPT,Studying,2.7,20,4.9,4,5,4.7,9.7,No
+U0297,24,Male,India,Student,Postgraduate,Student,54,ChatGPT,Research,2.7,0,5.1,3,8,13.1,6.5,Yes
+U0104,26,Male,India,Student,Undergraduate,Student,54,ChatGPT,Research,2.7,0,3.5,4,6,0.7,6.6,Maybe
+U0119,18,Other,India,Professional,Undergraduate,Business Analyst,765,Microsoft Copilot,Data Analysis,2.8,0,5.7,5,8,13.1,6.8,Maybe
+U0147,23,Male,Kenya,Professional,Diploma,Data Analyst,894,ChatGPT,Data Analysis,2.8,0,4.5,2,4,8,7.4,Yes
+U0130,27,Male,India,Professional,Diploma,Software Developer,6766,ChatGPT,Coding,2.8,0,6.5,4,7,12.1,7,Yes
+U0185,23,Male,Pakistan,Student,Undergraduate,Student,243,Claude,Content Creation,2.8,25,3.6,3,4,4.3,8.1,Maybe
+U0140,25,Female,India,Student,Undergraduate,Student,0,Microsoft Copilot,Research,2.8,0,5,4,6,6.2,7.3,Yes
+U0021,23,Female,Brazil,Professional,High School,Software Developer,4006,Microsoft Copilot,Coding,2.9,20,9.4,3,4,1.7,4.7,Yes
+U0270,32,Male,USA,Professional,Diploma,Software Developer,3795,Microsoft Copilot,Coding,2.9,10,3.9,4,5,0.8,4.5,No
+U0187,44,Female,Pakistan,Student,Undergraduate,Student,0,DeepSeek,Coding,2.9,0,6,3,6,4.4,8.1,Yes
+U0091,24,Male,Germany,Student,High School,Student,0,Claude,Writing,2.9,20,8.1,3,5,5.3,6.4,Maybe
+U0023,23,Male,Brazil,Student,High School,Student,59,ChatGPT,Writing,3,20,7.7,3,6,7.3,4.8,Yes
+U0063,17,Male,Canada,Student,High School,Student,63,Claude,Writing,3,10,4.1,5,8,5,5.9,No
+U0201,61,Male,Philippines,Student,Undergraduate,Student,678,ChatGPT,Writing,3,0,5,3,7,5.2,8.4,Yes
+U0031,25,Male,Brazil,Student,Undergraduate,Student,415,Microsoft Copilot,Research,3,10,5,3,6,5.6,5.1,Yes
+U0048,31,Female,Canada,Professional,Undergraduate,Content Writer,1930,Google Gemini,Writing,3.1,20,7.6,3,5,1.2,5.6,Yes
+U0010,49,Female,Australia,Professional,Undergraduate,Content Writer,243,ChatGPT,Writing,3.2,0,3.6,4,6,3.8,3.8,Yes
+U0085,64,Female,France,Student,PhD,Student,518,ChatGPT,Studying,3.2,50,3.3,2,6,12.4,6.3,Yes
+U0298,41,Female,France,Student,PhD,Student,518,Google Gemini,Studying,3.2,0,3.7,4,7,5.6,6.3,Maybe
+U0086,27,Female,France,Professional,Undergraduate,Content Writer,965,Grammarly,Writing,3.3,0,5,4,6,0,6.4,No
+U0150,49,Female,Kenya,Professional,Undergraduate,Content Writer,889,ChatGPT,Writing,3.3,0,6,5,8,16.5,7.4,Yes
+U0202,32,Female,Philippines,Student,Undergraduate,Student,110,ChatGPT,Research,3.3,0,5.7,2,5,5.3,8.4,Yes
+U0009,28,Female,Australia,Student,Undergraduate,Student,0,Google Gemini,Coding,3.3,20,5,2,3,0,3.7,Maybe
+U0084,43,Male,France,Professional,Undergraduate,Business Analyst,1104,Grammarly,Data Analysis,3.4,0,8.8,2,4,3.8,6.3,Yes
+U0190,23,Male,Pakistan,Professional,Undergraduate,Content Manager,1930,Microsoft Copilot,Content Creation,3.4,20,7.8,5,10,5.9,8.2,Yes
+U0218,38,Male,Philippines,Professional,Diploma,Software Developer,1405,ChatGPT,Coding,3.4,10,6.2,4,8,2.7,8.7,No
+U0260,28,Female,USA,Student,PhD,Student,60,Grammarly,Studying,3.4,0,4.8,3,6,2.4,11.2,No
+U0121,27,Female,India,Student,Undergraduate,Student,435,Claude,Studying,3.4,20,1.9,5,10,13.6,6.8,Yes
+U0143,63,Male,India,Student,Undergraduate,Student,0,Claude,Content Creation,3.4,0,4.8,3,7,9,7.3,Yes
+U0020,40,Female,Australia,Student,Postgraduate,Student,661,ChatGPT,Writing,3.5,10,2.3,4,6,7.7,4.6,Yes
+U0116,22,Male,India,Student,Undergraduate,Student,79,Google Gemini,Content Creation,3.5,0,3.4,3,6,2.9,6.8,Yes
+U0296,20,Male,India,Student,Undergraduate,Student,79,Google Gemini,Content Creation,3.5,0,5.3,3,5,1.3,6.8,Yes
+U0007,44,Male,Australia,Student,Postgraduate,Student,134,Claude,Research,3.6,0,7.3,4,5,4.3,3.2,Yes
+U0162,31,Female,Nigeria,Professional,Undergraduate,Researcher,258,DeepSeek,Research,3.7,0,5.1,4,6,3,7.6,No
+U0288,28,Male,USA,Professional,Postgraduate,Software Engineer,513,ChatGPT,Coding,3.7,20,5.5,5,8,15.6,7.2,No
+U0241,36,Male,UK,Student,High School,Student,670,ChatGPT,Studying,3.7,20,5.2,3,6,10.7,9.5,Yes
+U0129,41,Female,India,Student,Undergraduate,Student,95,Microsoft Copilot,Writing,3.7,10,5,4,7,5,7,Yes
+U0055,27,Male,Canada,Professional,Postgraduate,Software Engineer,579,Microsoft Copilot,Coding,3.8,10,6.8,5,8,10.5,5.8,Yes
+U0289,30,Male,Canada,Professional,Postgraduate,Software Engineer,579,Microsoft Copilot,Coding,3.8,25,4.1,4,9,7.1,5.8,Yes
+U0214,22,Male,Philippines,Student,Undergraduate,Student,192,ChatGPT,Writing,3.8,20,5,3,5,7.3,8.6,No
+U0026,35,Female,Brazil,Professional,Undergraduate,Administrative Officer,2464,Google Gemini,Office Work,3.9,10,1.6,2,6,14.2,4.8,No
+U0035,58,Male,Brazil,Professional,Undergraduate,Data Analyst,3117,Claude,Data Analysis,3.9,0,5,4,9,19.4,5.2,Maybe
+U0105,27,Male,India,Student,Undergraduate,Student,135,Claude,Studying,3.9,10,7.7,2,5,5.8,6.6,Yes
+U0174,27,Male,Pakistan,Student,High School,Student,0,Claude,Coding,3.9,0,4.8,4,8,8.9,7.8,Maybe
+U0172,22,Female,Pakistan,Student,Undergraduate,Student,0,ChatGPT,Writing,3.9,0,5.7,2,3,4.5,7.8,Maybe
+U0284,55,Female,Germany,Professional,Undergraduate,Software Developer,3622,ChatGPT,Coding,4,20,4.7,4,6,3.5,7.2,Yes
+U0099,18,Male,Germany,Student,Undergraduate,Student,578,ChatGPT,Studying,4,20,5.8,4,5,0,6.5,No
+U0113,27,Female,India,Professional,Postgraduate,Software Developer,6851,Google Gemini,Coding,4.1,0,10,4,5,5.2,6.7,Yes
+U0101,27,Male,Germany,Student,Undergraduate,Student,98,Microsoft Copilot,Studying,4.1,20,3.3,3,3,4.2,6.5,Yes
+U0263,41,Female,USA,Student,Undergraduate,Student,438,Perplexity AI,Research,4.1,0,1.9,4,5,3.2,11.6,Yes
+U0123,22,Female,India,Student,Undergraduate,Student,80,Grammarly,Research,4.1,20,6.6,5,6,5.7,6.9,Yes
+U0065,31,Male,Canada,Student,Undergraduate,Student,334,ChatGPT,Studying,4.1,0,4.3,3,4,7,6,Yes
+U0220,40,Female,Philippines,Professional,Diploma,Administrative Officer,1613,Google Gemini,Office Work,4.2,20,3.1,2,6,11.5,8.7,No
+U0186,39,Male,Pakistan,Professional,PhD,Professor,1148,Grammarly,Writing,4.3,0,5.3,3,4,4.3,8.1,Maybe
+U0255,23,Male,USA,Professional,Postgraduate,Software Engineer,3610,Google Gemini,Coding,4.3,0,5.2,3,5,5.4,10.5,Yes
+U0146,23,Female,India,Student,Undergraduate,Student,540,ChatGPT,Studying,4.3,0,3.3,3,6,2.9,7.4,No
+U0175,27,Male,Pakistan,Professional,PhD,Content Strategist,1632,ChatGPT,Content Creation,4.4,0,5.8,5,9,11.3,7.8,No
+U0155,49,Male,Nigeria,Professional,Diploma,Content Writer,2303,Perplexity AI,Writing,4.4,0,5.6,2,5,6,7.5,Yes
+U0151,39,Female,Kenya,Professional,Postgraduate,Software Developer,1106,Microsoft Copilot,Coding,4.4,0,6.1,4,6,9.4,7.4,Maybe
+U0294,19,Female,Kenya,Professional,Postgraduate,Software Developer,1106,Microsoft Copilot,Coding,4.4,0,4.6,4,6,9.4,7.4,Yes
+U0249,28,Female,USA,Professional,Diploma,Software Developer,3579,Microsoft Copilot,Coding,4.4,0,5.6,3,6,5.6,10,Maybe
+U0247,44,Female,UK,Professional,Postgraduate,Data Analyst,3462,Google Gemini,Data Analysis,4.5,0,4.5,3,7,2.6,9.9,Yes
+U0243,43,Male,UK,Professional,Undergraduate,Customer Support Specialist,5355,Google Gemini,Customer Support,4.6,20,7,4,6,7.7,9.6,Yes
+U0257,18,Female,USA,Professional,High School,Software Developer,1002,Meta AI,Coding,4.6,0,5,4,7,5,10.7,Yes
+U0171,63,Female,Pakistan,Professional,High School,Data Entry Specialist,3878,Claude,Data Analysis,4.8,0,3.9,2,5,4.4,7.8,Maybe
+U0131,28,Male,India,Professional,Diploma,Administrative Officer,5966,ChatGPT,Office Work,4.9,10,8.6,2,3,1.3,7.1,Yes
+U0050,20,Female,Canada,Professional,Undergraduate,Content Writer,969,ChatGPT,Writing,4.9,20,3.9,3,6,9.8,5.6,No
+U0083,28,Female,France,Professional,PhD,Data Scientist,4815,Microsoft Copilot,Data Analysis,4.9,20,5.5,4,6,3,6.3,Yes
+U0078,22,Male,Canada,Student,Undergraduate,Student,106,ChatGPT,Data Analysis,4.9,0,5.7,4,7,4.8,6.2,Yes
+U0261,21,Female,USA,Student,Undergraduate,Student,0,Microsoft Copilot,Coding,4.9,0,3.3,4,9,9.4,11.3,Yes
+U0242,23,Female,UK,Professional,High School,Administrative Officer,1930,Claude,Office Work,5,20,3.2,4,5,6.4,9.6,No
+U0285,27,Male,Australia,Professional,Undergraduate,Content Writer,1354,ChatGPT,Writing,5,0,4.2,4,7,7.2,7.2,Maybe
+U0170,23,Other,Pakistan,Professional,Undergraduate,Customer Support Executive,983,Claude,Customer Support,5,10,4.1,4,5,2.8,7.8,Maybe
+U0211,20,Male,Philippines,Student,Undergraduate,Student,547,Claude,Research,5,0,3.9,4,5,2.9,8.6,Yes
+U0070,27,Female,Canada,Student,Undergraduate,Student,234,ChatGPT,Studying,5.1,25,4.9,4,6,3.6,6.1,Yes
+U0008,16,Male,Australia,Student,Undergraduate,Student,531,ChatGPT,Writing,5.2,25,8.6,4,8,4.7,3.2,Yes
+U0005,27,Female,Australia,Professional,Postgraduate,Content Strategist,2050,Meta AI,Content Creation,5.3,0,3.8,2,5,11.6,3,Yes
+U0132,38,Male,India,Student,Undergraduate,Student,0,ChatGPT,Research,5.4,0,7.6,4,6,4,7.1,No
+U0014,17,Male,Australia,Student,High School,Student,169,ChatGPT,Studying,5.4,30,7,4,6,17.2,4.1,Yes
+U0073,26,Male,Canada,Student,Undergraduate,Student,397,Google Gemini,Research,5.4,0,8.1,3,7,15.8,6.1,Yes
+U0071,22,Male,Canada,Professional,Postgraduate,Data Analyst,1699,Perplexity AI,Data Analysis,5.5,0,5.1,3,7,9.3,6.1,Maybe
+U0136,27,Male,India,Professional,Diploma,Software Developer,544,Google Gemini,Coding,5.5,20,5,5,9,11.4,7.2,No
+U0012,20,Male,Australia,Professional,Undergraduate,Software Developer,3693,Microsoft Copilot,Coding,5.5,0,6.9,3,4,2,4.1,No
+U0153,36,Male,Nigeria,Student,High School,Student,0,Microsoft Copilot,Studying,5.5,0,7.8,5,7,5.6,7.5,Yes
+U0217,22,Male,Philippines,Professional,Undergraduate,Customer Support Specialist,8903,ChatGPT,Customer Support,5.7,0,4.7,4,7,6.4,8.6,Yes
+U0013,23,Male,Australia,Professional,High School,Web Developer,3779,ChatGPT,Coding,5.7,20,7.9,4,6,4.8,4.1,Yes
+U0252,34,Female,USA,Professional,Postgraduate,Researcher,3114,Perplexity AI,Research,5.7,10,3.4,3,5,0.1,10.2,No
+U0180,45,Female,Pakistan,Professional,PhD,Research Scientist,1193,ChatGPT,Research,5.8,0,2.6,2,4,2.2,8,Yes
+U0191,25,Female,Pakistan,Student,Undergraduate,Student,387,ChatGPT,Coding,5.8,30,7.9,4,7,6.2,8.2,Yes
+U0062,27,Male,Canada,Student,Postgraduate,Student,0,Microsoft Copilot,Studying,5.9,0,6.2,3,7,8.4,5.9,Yes
+U0273,30,Female,USA,Student,Undergraduate,Student,0,ChatGPT,Content Creation,5.9,0,6.3,5,7,3.1,5.9,Yes
+U0148,23,Male,Kenya,Student,Undergraduate,Student,75,Microsoft Copilot,Studying,5.9,0,4.4,3,8,10.9,7.4,Yes
+U0256,29,Female,USA,Professional,Undergraduate,Customer Support Executive,915,ChatGPT,Customer Support,6,0,2.5,4,6,2.8,10.7,No
+U0188,31,Male,Pakistan,Student,High School,Student,482,DeepSeek,Research,6,0,2.4,4,6,8.2,8.1,No
+U0293,27,Male,Pakistan,Student,High School,Student,482,DeepSeek,Research,6,0,4,3,7,6.7,8.1,Maybe
+U0025,23,Other,Brazil,Student,Undergraduate,Student,0,ChatGPT,Research,6.1,20,6.2,4,8,10.7,4.8,Yes
+U0196,23,Male,Pakistan,Student,Undergraduate,Student,58,ChatGPT,Writing,6.3,0,6.9,4,6,4.3,8.3,Yes
+U0052,30,Male,Canada,Student,High School,Student,221,Perplexity AI,Research,6.5,20,5.5,3,5,12.4,5.7,Maybe
+U0064,22,Male,Canada,Student,Undergraduate,Student,104,ChatGPT,Studying,6.8,10,4,3,5,2.1,6,Yes
+U0096,23,Male,Germany,Student,High School,Student,884,Google Gemini,Research,7,20,5,4,9,10.5,6.4,Maybe
+U0138,20,Female,India,Student,Postgraduate,Student,324,Microsoft Copilot,Coding,7.1,30,7.7,4,6,3.6,7.3,No
+U0295,17,Female,India,Student,Postgraduate,Student,324,Microsoft Copilot,Coding,7.1,0,5.2,3,6,0,7.3,Yes
+U0097,30,Female,Germany,Student,Postgraduate,Student,524,ChatGPT,Writing,7.2,0,5.4,2,6,14.1,6.4,Yes
+U0238,18,Male,UK,Student,High School,Student,62,ChatGPT,Content Creation,7.2,20,5.2,3,4,3,9.5,Yes
+U0016,23,Female,Australia,Student,Undergraduate,Student,0,ChatGPT,Studying,7.4,0,6.1,5,5,3.6,4.4,Maybe
+U0060,43,Female,Canada,Student,Undergraduate,Student,190,ChatGPT,Research,7.7,0,6.8,5,7,4.8,5.9,Maybe
+U0183,27,Other,Pakistan,Student,Undergraduate,Student,390,DeepSeek,Writing,7.9,0,4.9,4,8,7.2,8,No
+U0036,18,Female,Brazil,Professional,Postgraduate,Content Strategist,5669,ChatGPT,Writing,8,0,8.1,3,8,7.9,5.3,Yes
+U0109,25,Female,India,Student,High School,Student,595,ChatGPT,Coding,8,0,4.7,4,7,3.4,6.7,Maybe
+U0139,27,Male,India,Professional,High School,Content Writer,672,Claude,Content Creation,8.1,0,2,4,7,3.9,7.3,No
+U0199,48,Male,Philippines,Professional,Postgraduate,Customer Support Specialist,1262,Google Gemini,Customer Support,8.5,0,4.8,4,7,1.8,8.4,No
+U0281,39,Female,Pakistan,Student,Postgraduate,Student,167,ChatGPT,Writing,8.6,20,3.1,3,5,1.7,7.2,No
+U0219,41,Male,Philippines,Student,Postgraduate,Student,206,Google Gemini,Studying,9.1,0,3.9,4,6,5.7,8.7,Yes
+U0182,17,Female,Pakistan,Student,High School,Student,0,Microsoft Copilot,Writing,9.5,20,4,4,5,2.6,8,No
+U0228,32,Male,UK,Student,High School,Student,109,ChatGPT,Research,9.6,10,5.5,3,5,1.5,9.1,Maybe
+U0253,32,Female,USA,Professional,Undergraduate,Customer Support Specialist,6705,DeepSeek,Customer Support,9.7,30,6.9,4,6,2.7,10.3,Yes
+U0262,39,Male,USA,Student,Undergraduate,Student,0,ChatGPT,Writing,9.7,20,5,3,8,15.1,11.3,Maybe
+U0072,54,Female,Canada,Student,High School,Student,50,Grammarly,Coding,9.8,0,3.2,4,7,13.2,6.1,No
+U0192,31,Male,Pakistan,Professional,High School,Administrative Officer,557,ChatGPT,Office Work,9.9,0,4.9,4,8,0.6,8.3,Yes
+U0046,27,Female,Brazil,Professional,Diploma,Researcher,585,Google Gemini,Research,2.3,20,2.6,2,5,0,5.6,No
